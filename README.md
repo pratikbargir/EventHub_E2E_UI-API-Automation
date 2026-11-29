@@ -1,7 +1,7 @@
 # EventHub_E2E_UI-API-Automation
 1. This Automation suite is prepared for EventHub Webpage to automate Event booking and some validation tests.
 2. Till now we have added E2E flow for Below Pages:
-   **Login Page**
+  /n **Login Page**
    <img width="1265" height="796" alt="login_Page" src="https://github.com/user-attachments/assets/e75773c2-b10f-4661-839b-b217238fc4b1" />
 
    **Home Page**
