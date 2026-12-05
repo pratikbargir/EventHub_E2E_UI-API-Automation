@@ -6,6 +6,7 @@ import com.microsoft.playwright.Page;
 import com.microsoft.playwright.Playwright;
 import io.cucumber.java.After;
 import io.cucumber.java.Before;
+import io.cucumber.java.en.And;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
@@ -68,5 +69,25 @@ public class EventHub_StepDef {
     @Then("I verify the event is added successfully")
     public void iVerifyTheEventIsAddedSuccessfully() throws InterruptedException {
         eventHub_pageActions.checkEventCreation();
+    }
+
+    @Then("I click on Events tab")
+    public void iClickOnEventsTab() {
+        eventHub_pageActions.clickOnEventsTab();
+    }
+
+    @And("I search for the event and click on Book button")
+    public void iSearchForTheEventAndClickOnBookButton() throws InterruptedException {
+        eventHub_pageActions.searchEventandBook();
+    }
+
+    @Then("I provide booking details and click on Book button")
+    public void iProvideBookingDetailsAndClickOnBookButton() throws InterruptedException {
+        eventHub_pageActions.provideBookingDetailsAndBook();
+    }
+
+    @Then("I verify the event is booked successfully")
+    public void iVerifyTheEventIsBookedSuccessfully() throws InterruptedException {
+        eventHub_pageActions.verifyBooking();
     }
 }
